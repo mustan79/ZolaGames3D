@@ -18,3 +18,5 @@ unity/ZolaJourney/Logs/
 unity/ZolaJourney/UserSettings/
 unity/ZolaJourney/*.sln
 unity/ZolaJourney/*.csproj
+
+unity/ZolaJourney/Packages/com.unity.webrtc/
