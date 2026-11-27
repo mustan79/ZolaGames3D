@@ -1,0 +1,106 @@
+{
+  "Matematik": [
+    [
+      1,
+      2,
+      "3 artı 4 kaçtır?",
+      "7"
+    ],
+    [
+      3,
+      4,
+      "6 çarpı 7 kaçtır?",
+      "42"
+    ],
+    [
+      5,
+      6,
+      "Bir üçgenin iç açıları toplamı kaç derecedir?",
+      "180"
+    ],
+    [
+      7,
+      8,
+      "144 sayısının karekökü kaçtır?",
+      "12"
+    ]
+  ],
+  "Türkçe": [
+    [
+      1,
+      2,
+      "'Büyük' kelimesinin zıt anlamlısı nedir?",
+      "küçük"
+    ],
+    [
+      3,
+      4,
+      "Bir cümlenin sonuna soru soruluyorsa hangi işaret konur?",
+      "soru işareti"
+    ],
+    [
+      5,
+      6,
+      "'Cevap' kelimesinin eş anlamlısı nedir?",
+      "yanıt"
+    ],
+    [
+      7,
+      8,
+      "İnsan dışındaki varlıklara insan özelliği vermeye ne denir?",
+      "kişileştirme"
+    ]
+  ],
+  "Fen": [
+    [
+      1,
+      2,
+      "Gündüz gökyüzünü aydınlatan yıldızın adı nedir?",
+      "güneş"
+    ],
+    [
+      3,
+      4,
+      "Suyun donma noktası kaç santigrat derecedir?",
+      "0"
+    ],
+    [
+      5,
+      6,
+      "Bitkilerin ışıkla besin üretmesine ne denir?",
+      "fotosentez"
+    ],
+    [
+      7,
+      8,
+      "Kuvvetin SI birimi nedir?",
+      "newton"
+    ]
+  ],
+  "Genel": [
+    [
+      1,
+      2,
+      "Türkiye'nin başkenti neresidir?",
+      "ankara"
+    ],
+    [
+      3,
+      4,
+      "Bir yılda kaç ay vardır?",
+      "12"
+    ],
+    [
+      5,
+      6,
+      "Dünyanın doğal uydusunun adı nedir?",
+      "ay"
+    ],
+    [
+      7,
+      8,
+      "İstiklal Marşı'nın yazarı kimdir?",
+      "mehmet akif ersoy"
+    ]
+  ]
+}

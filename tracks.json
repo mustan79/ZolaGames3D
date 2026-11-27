@@ -1,0 +1,350 @@
+{
+  "Ana Parkur": {
+    "name_tr": "Ana Parkur",
+    "size": 25,
+    "start_pos": 1,
+    "end_pos": 25,
+    "squares": {
+      "3": {
+        "action": [
+          "card",
+          null
+        ],
+        "desc": "Kart Çek!"
+      },
+      "5": {
+        "action": [
+          "redirect",
+          "Dağ Yolu"
+        ],
+        "desc": "Dağ Yoluna Saptın!"
+      },
+      "7": {
+        "action": [
+          "move",
+          3
+        ],
+        "desc": "Kestirme Buldun! 3 İleri."
+      },
+      "10": {
+        "action": [
+          "wait",
+          1
+        ],
+        "desc": "Yol Kapalı! 1 Tur Bekle."
+      },
+      "12": {
+        "action": [
+          "redirect",
+          "Tarla Yolu"
+        ],
+        "desc": "Tarla Yoluna Saptın!"
+      },
+      "15": {
+        "action": [
+          "card",
+          null
+        ],
+        "desc": "Kart Çek!"
+      },
+      "19": {
+        "action": [
+          "redirect",
+          "Orman Yolu"
+        ],
+        "desc": "Orman Yoluna Saptın!"
+      },
+      "21": {
+        "action": [
+          "treasure"
+        ],
+        "desc": "Hazine Sandığı Buldun!"
+      },
+      "22": {
+        "action": [
+          "move",
+          -2
+        ],
+        "desc": "Yanlış Yol! 2 Geri."
+      },
+      "24": {
+        "action": [
+          "redirect",
+          "Köy Yolu"
+        ],
+        "desc": "Köy Yoluna Saptın!"
+      },
+      "25": {
+        "action": [
+          "finish"
+        ],
+        "desc": "Tebrikler, Ana Parkuru Bitirdin!"
+      }
+    }
+  },
+  "Dağ Yolu": {
+    "name_tr": "Dağ Yolu",
+    "size": 15,
+    "start_pos": 1,
+    "end_pos": 15,
+    "entry_point_from_main": 5,
+    "squares": {
+      "3": {
+        "action": [
+          "card",
+          [
+            "Doğa Bilgisi"
+          ]
+        ],
+        "desc": "Doğa Bilgisi Kartı Çek!"
+      },
+      "5": {
+        "action": [
+          "kapisma",
+          "dag_canavari",
+          "dag_canavari"
+        ],
+        "desc": "Dağ Canavarı ile Kapış!"
+      },
+      "7": {
+        "action": [
+          "challenge",
+          "soru",
+          "genel kültür"
+        ],
+        "desc": "Dağ Zirvesi Sorusu!"
+      },
+      "9": {
+        "action": [
+          "wait",
+          1
+        ],
+        "desc": "Çığ Düştü! 1 Tur Bekle."
+      },
+      "11": {
+        "action": [
+          "move",
+          2
+        ],
+        "desc": "Gizli Geçit! 2 İleri."
+      },
+      "13": {
+        "action": [
+          "move",
+          -2
+        ],
+        "desc": "Kaygan Zemin! 2 Geri."
+      },
+      "15": {
+        "action": [
+          "redirect",
+          "Ana Parkur"
+        ],
+        "desc": "Ana Parkura Geri Döndün!"
+      }
+    }
+  },
+  "Orman Yolu": {
+    "name_tr": "Orman Yolu",
+    "size": 18,
+    "start_pos": 1,
+    "end_pos": 18,
+    "entry_point_from_main": 19,
+    "squares": {
+      "4": {
+        "action": [
+          "card",
+          [
+            "Doğa Bilgisi",
+            "Hayvanlar Bilgisi"
+          ]
+        ],
+        "desc": "Doğa veya Hayvan Kartı Çek!"
+      },
+      "6": {
+        "action": [
+          "kapisma",
+          "ayi",
+          "ayi"
+        ],
+        "desc": "Ayı ile Kapış!"
+      },
+      "8": {
+        "action": [
+          "wait",
+          1
+        ],
+        "desc": "Mağarada Kayboldun! 1 Tur Bekle."
+      },
+      "10": {
+        "action": [
+          "score",
+          3
+        ],
+        "desc": "Orman Meyvesi Buldun! +3 Puan."
+      },
+      "12": {
+        "action": [
+          "challenge",
+          "soru",
+          "doğa bilgisi"
+        ],
+        "desc": "Yönünü Bul!"
+      },
+      "14": {
+        "action": [
+          "move",
+          2
+        ],
+        "desc": "Patika Buldun! 2 İleri."
+      },
+      "16": {
+        "action": [
+          "move",
+          -1
+        ],
+        "desc": "Dikenli Çalı! 1 Geri."
+      },
+      "18": {
+        "action": [
+          "redirect",
+          "Ana Parkur"
+        ],
+        "desc": "Ana Parkura Geri Döndün!"
+      }
+    }
+  },
+  "Tarla Yolu": {
+    "name_tr": "Tarla Yolu",
+    "size": 16,
+    "start_pos": 1,
+    "end_pos": 16,
+    "entry_point_from_main": 12,
+    "squares": {
+      "3": {
+        "action": [
+          "card",
+          [
+            "Temel Bilgiler",
+            "Köy Bilgisi"
+          ]
+        ],
+        "desc": "Temel veya Köy Kartı Çek!"
+      },
+      "5": {
+        "action": [
+          "challenge",
+          "soru",
+          "matematik"
+        ],
+        "desc": "Bulmaca Zamanı!"
+      },
+      "7": {
+        "action": [
+          "wait",
+          1
+        ],
+        "desc": "Traktör Yolu Kesti! 1 Tur Bekle."
+      },
+      "9": {
+        "action": [
+          "move",
+          2
+        ],
+        "desc": "Çayırdan Kestirme! 2 İleri."
+      },
+      "11": {
+        "action": [
+          "challenge",
+          "soru",
+          "köy bilgisi"
+        ],
+        "desc": "Korkuluk Sana Sordu!"
+      },
+      "13": {
+        "action": [
+          "move",
+          -2
+        ],
+        "desc": "Ekinlere Girdin! 2 Geri."
+      },
+      "16": {
+        "action": [
+          "redirect",
+          "Ana Parkur"
+        ],
+        "desc": "Ana Parkura Geri Döndün!"
+      }
+    }
+  },
+  "Köy Yolu": {
+    "name_tr": "Köy Yolu",
+    "size": 17,
+    "start_pos": 1,
+    "end_pos": 17,
+    "entry_point_from_main": 24,
+    "squares": {
+      "3": {
+        "action": [
+          "card",
+          [
+            "Köy Bilgisi",
+            "Temel Bilgiler"
+          ]
+        ],
+        "desc": "Köy veya Temel Kartı Çek!"
+      },
+      "5": {
+        "action": [
+          "move",
+          2
+        ],
+        "desc": "Evlerin Arasından Kestirme! 2 İleri."
+      },
+      "7": {
+        "action": [
+          "score",
+          3
+        ],
+        "desc": "Yemek İkram Edildi! +3 Puan."
+      },
+      "9": {
+        "action": [
+          "kapisma",
+          "kopek",
+          "kopek"
+        ],
+        "desc": "Sinirli Köpekle Kapış!"
+      },
+      "11": {
+        "action": [
+          "move",
+          -2
+        ],
+        "desc": "Eşekten Korktun! 2 Geri."
+      },
+      "13": {
+        "action": [
+          "wait",
+          1
+        ],
+        "desc": "Köyde Şenlik Var! 1 Tur Bekle."
+      },
+      "15": {
+        "action": [
+          "challenge",
+          "soru",
+          "genel kültür"
+        ],
+        "desc": "Çeşmenin Suyu Bulmacası!"
+      },
+      "17": {
+        "action": [
+          "redirect",
+          "Ana Parkur"
+        ],
+        "desc": "Ana Parkura Geri Döndün!"
+      }
+    }
+  }
+}

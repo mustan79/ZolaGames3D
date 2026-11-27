@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "title": "Maceraya Yolculuk 3D nasıl oynanır?",
+  "sections": [
+    {
+      "title": "Amacın ve yolculuk",
+      "text": "Bu oyunda zar ve sıra bekleme yok. Beş parkurda yürür, soruları çözer ve eşyaları kullanırsın. Ana yolun sonuna ilk varan oyunu bitirir. Yan yolları tamamlayınca ana yola dönersin."
+    },
+    {
+      "title": "Hareket ve enerji",
+      "text": "PC: W ileri, S geri; fare veya oklarla çevrene bak, C ile yola dön. Shift + W koşar ve enerji harcar. Durunca veya yürüyünce enerji yenilenir. Telefonda ekrandaki İleri, Geri, Koş ve ok düğmelerini kullan."
+    },
+    {
+      "title": "Çanta ve eşyalar",
+      "text": "E ile yakındaki eşyayı al. Çantanın beş yuvasından 1–5 ile seçim yap; F kullanır, Q bırakır. Telefonda Al, Kullan, Bırak ve yuva düğmeleri vardır. Dal kapışmayı kolaylaştırır; kağıt soru açar; kutu yıldız verir; şişe ana yolda ormana yönlendirir, yan yolda geri dönüşüm puanı verir; meyve enerji ve puan verir."
+    },
+    {
+      "title": "Kartlar, puanlar ve bonus",
+      "text": "Kart ekranında kategori seç. Soruyu okuyup yanıtını yaz ve Yanıtla düğmesine bas. Soru düzeyi seçtiğin sınıfa göredir. Her 5 puan bir yıldıza dönüşür. Bonus her parkurda bir kez +3 puan verir; PC’de B, telefonda ayarlar menüsündedir."
+    },
+    {
+      "title": "Kapışma ve Bilge Adam",
+      "text": "Hareketli işaret yeşil alandayken yumurta at; üç isabet kazanır. PC’de Boşluk, telefonda Yumurta at düğmesi kullanılır. Beş yumurtan parkurlar boyunca taşınır. Çantadaki dal hedef alanını genişletir. Bilge Adam bir yıldız veya yıldız yoksa 50 puan ister; kart ve cevap ekranında kullanılamaz."
+    },
+    {
+      "title": "Ses, duraklatma ve arkadaşlar",
+      "text": "PC’de P veya Esc duraklatır; M mikrofonu açar/kapatır; H/F2 durumunu, J çevreni, R hikayeyi okur. T hikayeyi geçer. Telefonda Ayarlar düğmesiyle duraklatma, durum okuma ve mikrofon seçeneklerine ulaş. Duraklatma yalnız seni bekletir; arkadaşların devam edebilir. Canlı ses yalnız aynı parkurdaki yakın oyunculara gider; mikrofon izni vermeden de oynayabilirsin."
+    },
+    {
+      "title": "Hazır olunca",
+      "text": "Okudum, devam et ile oda kurma veya katılma isteğini gönder. Kurucu katılımları onaylar ve Yolculuğa başla düğmesine basar. Nasıl oynanır bölümünü bekleme ekranından tekrar açabilirsin."
+    }
+  ]
+}
